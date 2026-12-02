@@ -5,352 +5,301 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Primary SEO -->
-  <title>Aditya Borate | AI Researcher | IIT Gandhinagar | Caltech</title>
-  <meta name="description" content="Aditya Borate is an undergraduate AI researcher at IIT Gandhinagar and Visiting Researcher at Caltech, working on computer vision, medical imaging, and generative models.">
-  <meta name="keywords" content="Aditya Borate, AI researcher, medical imaging, IIT Gandhinagar, Caltech, computer vision, generative models, vision-language models, deep learning">
+  <title>Aditya Borate</title>
+  <meta name="description" content="Aditya Borate is an undergraduate in Artificial Intelligence at IIT Gandhinagar and a Visiting Undergraduate Researcher at Caltech, working on computer vision, medical AI and generative modeling.">
+  <meta name="keywords" content="Aditya Borate, AI researcher, computer vision, medical AI, generative models, medical imaging, IIT Gandhinagar, Caltech">
   <meta name="author" content="Aditya Borate">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f5efe6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1320" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://adi776borate.github.io/">
 
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Aditya Borate">
+  <meta property="og:description" content="Undergraduate in Artificial Intelligence at IIT Gandhinagar and Visiting Undergraduate Researcher at Caltech.">
+  <meta property="og:url" content="https://adi776borate.github.io/">
+  <meta property="og:image" content="https://adi776borate.github.io/assets/avatar.jpg">
+  <meta name="twitter:card" content="summary">
 
-  <!-- Robots -->
-  <meta name="robots" content="index, follow">
-
-  <!-- Structured Data: Person -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Aditya Borate",
     "url": "https://adi776borate.github.io/",
-    "image": "https://adi776borate.github.io/assets/profile.jpg",
+    "image": "https://adi776borate.github.io/assets/avatar.jpg",
     "email": "aditya.borate@iitgn.ac.in",
     "sameAs": [
       "https://github.com/adi776borate",
       "https://www.linkedin.com/in/aditya-borate/"
     ],
     "affiliation": [
-      {
-        "@type": "Organization",
-        "name": "Indian Institute of Technology Gandhinagar"
-      },
-      {
-        "@type": "Organization",
-        "name": "California Institute of Technology"
-      }
+      { "@type": "Organization", "name": "California Institute of Technology" },
+      { "@type": "Organization", "name": "Indian Institute of Technology Gandhinagar" }
     ],
     "jobTitle": "Visiting Undergraduate Researcher",
-    "description": "Undergraduate AI researcher working on computer vision, medical imaging, generative models, and vision-language models."
+    "knowsAbout": ["Computer vision", "Medical AI", "Generative models", "Medical imaging", "Multimodal learning"],
+    "description": "Undergraduate AI researcher working on computer vision, medical AI and generative modeling."
   }
   </script>
 
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
   <script data-goatcounter="https://adi776borate.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="main-wrapper">
-    <!-- Header Navigation Actions -->
-    <div class="header-actions">
-      <a class="header-link" href="https://drive.google.com/file/d/1KqMCdCuFKTSWW8DXolCUhb8vnjLhB6Dx/view?usp=sharing" target="_blank">[CV]</a>
-      <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle theme">
-        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="12" cy="12" r="5"></circle>
-          <line x1="12" y1="1" x2="12" y2="3"></line>
-          <line x1="12" y1="21" x2="12" y2="23"></line>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-          <line x1="1" y1="12" x2="3" y2="12"></line>
-          <line x1="21" y1="12" x2="23" y2="12"></line>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-name" href="#top">Aditya Borate</a>
+      <ul class="nav-links">
+        <li class="hide-sm"><a href="#news">News</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Presentations</a></li>
+        <li><a href="https://drive.google.com/file/d/1KqMCdCuFKTSWW8DXolCUhb8vnjLhB6Dx/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
     </div>
+  </header>
 
-    <!-- About Section: cat about.txt -->
-    <div class="about-grid">
-      <div class="bio-text">
-        <pageheading>Aditya Borate</pageheading>
-        <sectionheading>cat about.txt</sectionheading>
+  <main id="main">
 
-        <p>
-          I am an undergraduate student in Artificial Intelligence at the <a href="https://iitgn.ac.in"
-            target="_blank">Indian Institute of Technology Gandhinagar</a>. Currently, I am a Visiting Undergraduate
-          Researcher at <a href="https://www.caltech.edu" target="_blank">California Institute of Technology
-            (Caltech)</a>, advised by <a href="https://ashishmahabal.net/" target="_blank">Dr. Ashish Mahabal</a>,
-          building an AI risk score to predict prostate cancer progression on active surveillance from 3D multimodal MRI.
-          Previously, I was a Summer Undergraduate Research Fellow (SURF) at Caltech developing AI-readiness frameworks
-          and Croissant-compliant data pipelines for medical imaging collections.
-        </p>
-
-        <p>
-          My research interests span medical AI and computer vision, with a focus on biomedical imaging, multimodal
-          learning, and generative modeling. I am interested in developing AI methods that can understand, model, and
-          recover information from complex visual data, ranging from scientific applications to generative vision and
-          inverse problems.
-        </p>
-
-        <div class="social-links">
-          <a href="mailto:aditya.borate@iitgn.ac.in" class="social-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>
-            Email
-          </a>
-          <a href="https://github.com/adi776borate" target="_blank" class="social-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path
-                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-            </svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/aditya-borate/" target="_blank" class="social-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-              <rect x="2" y="9" width="4" height="12" />
-              <circle cx="4" cy="4" r="2" />
-            </svg>
-            LinkedIn
-          </a>
+    <!-- ============ About ============ -->
+    <section class="hero" id="top">
+      <div class="hero-top">
+        <figure class="portrait">
+          <svg class="rangoli" viewBox="-334 -334 668 668" aria-hidden="true" focusable="false"><defs><mask id="rgCutRays" maskUnits="userSpaceOnUse" x="-334" y="-334" width="668" height="668"><rect x="-334" y="-334" width="668" height="668" fill="#fff"/><g transform="rotate(45)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(45)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(135)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(135)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(225)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(225)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(315)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><g transform="rotate(315)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 L 0 -6 L -38 -16 C -48 -20, -54 -36, -54 -62 C -54 -84, -34 -104, 0 -104 Z" fill="#000" stroke="none"/></g></g><polygon points="0,-165 165,0 0,165 -165,0" fill="#000"/><g transform="rotate(0)"><circle cx="0" cy="-212" r="28" fill="#000"/></g><g transform="rotate(90)"><circle cx="0" cy="-212" r="28" fill="#000"/></g><g transform="rotate(180)"><circle cx="0" cy="-212" r="28" fill="#000"/></g><g transform="rotate(270)"><circle cx="0" cy="-212" r="28" fill="#000"/></g></mask><mask id="rgCutScrolls" maskUnits="userSpaceOnUse" x="-334" y="-334" width="668" height="668"><rect x="-334" y="-334" width="668" height="668" fill="#fff"/><polygon points="0,-165 165,0 0,165 -165,0" fill="#000"/><g transform="rotate(0)"><circle cx="0" cy="-212" r="28" fill="#000"/></g><g transform="rotate(90)"><circle cx="0" cy="-212" r="28" fill="#000"/></g><g transform="rotate(180)"><circle cx="0" cy="-212" r="28" fill="#000"/></g><g transform="rotate(270)"><circle cx="0" cy="-212" r="28" fill="#000"/></g></mask></defs><g mask="url(#rgCutRays)"><g transform="rotate(45)"><line x1="-80" y1="-135" x2="-80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="-80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="-64" y1="-135" x2="-64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="-64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="-48" y1="-135" x2="-48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="-48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="-32" y1="-135" x2="-32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="-32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="-16" y1="-135" x2="-16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="-16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="0" y1="-135" x2="0" y2="-320" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="0" cy="-320" r="7.4" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="16" y1="-135" x2="16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="32" y1="-135" x2="32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="48" y1="-135" x2="48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="64" y1="-135" x2="64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(45)"><line x1="80" y1="-135" x2="80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(45)"><circle cx="80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="-80" y1="-135" x2="-80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="-80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="-64" y1="-135" x2="-64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="-64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="-48" y1="-135" x2="-48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="-48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="-32" y1="-135" x2="-32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="-32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="-16" y1="-135" x2="-16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="-16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="0" y1="-135" x2="0" y2="-320" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="0" cy="-320" r="7.4" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="16" y1="-135" x2="16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="32" y1="-135" x2="32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="48" y1="-135" x2="48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="64" y1="-135" x2="64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(135)"><line x1="80" y1="-135" x2="80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(135)"><circle cx="80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="-80" y1="-135" x2="-80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="-80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="-64" y1="-135" x2="-64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="-64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="-48" y1="-135" x2="-48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="-48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="-32" y1="-135" x2="-32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="-32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="-16" y1="-135" x2="-16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="-16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="0" y1="-135" x2="0" y2="-320" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="0" cy="-320" r="7.4" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="16" y1="-135" x2="16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="32" y1="-135" x2="32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="48" y1="-135" x2="48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="64" y1="-135" x2="64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(225)"><line x1="80" y1="-135" x2="80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(225)"><circle cx="80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="-80" y1="-135" x2="-80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="-80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="-64" y1="-135" x2="-64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="-64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="-48" y1="-135" x2="-48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="-48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="-32" y1="-135" x2="-32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="-32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="-16" y1="-135" x2="-16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="-16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="0" y1="-135" x2="0" y2="-320" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="0" cy="-320" r="7.4" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="16" y1="-135" x2="16" y2="-304" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="16" cy="-304" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="32" y1="-135" x2="32" y2="-288" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="32" cy="-288" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="48" y1="-135" x2="48" y2="-272" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="48" cy="-272" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="64" y1="-135" x2="64" y2="-256" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="64" cy="-256" r="5.8" fill="currentColor" class="f s5"/></g><g transform="rotate(315)"><line x1="80" y1="-135" x2="80" y2="-240" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(315)"><circle cx="80" cy="-240" r="5.8" fill="currentColor" class="f s5"/></g></g><g mask="url(#rgCutScrolls)"><g transform="rotate(45)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(45)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(45)"><g transform="translate(-58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(45)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(45)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(45)"><g transform="translate(58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(135)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(135)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(135)"><g transform="translate(-58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(135)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(135)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(135)"><g transform="translate(58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(225)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(225)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(225)"><g transform="translate(-58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(225)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(225)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(225)"><g transform="translate(58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(315)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(315)"><g transform="translate(-58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(315)"><g transform="translate(-58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g><g transform="rotate(315)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C 34 -104, 54 -84, 54 -62 C 54 -36, 48 -20, 38 -16 C 24 -11, 10 -22, 11 -36 C 12 -47, 23 -51, 30 -45 C 35 -40, 31 -32, 23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(315)"><g transform="translate(58, -116.67)"><path d="M 0 -104 C -34 -104, -54 -84, -54 -62 C -54 -36, -48 -20, -38 -16 C -24 -11, -10 -22, -11 -36 C -12 -47, -23 -51, -30 -45 C -35 -40, -31 -32, -23 -34" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" class="d s3" pathLength="1"/></g></g><g transform="rotate(315)"><g transform="translate(58, -116.67)"><circle cx="0" cy="-68" r="7.5" fill="currentColor" class="f s4"/></g></g></g><g transform="rotate(0)"><path d="M 0.00 -212.00 L -0.02 -211.80 L -0.09 -211.61 L -0.20 -211.43 L -0.35 -211.28 L -0.53 -211.15 L -0.75 -211.06 L -0.99 -211.01 L -1.25 -211.00 L -1.52 -211.04 L -1.80 -211.13 L -2.08 -211.27 L -2.34 -211.47 L -2.58 -211.71 L -2.80 -212.00 L -2.98 -212.34 L -3.12 -212.71 L -3.21 -213.12 L -3.24 -213.56 L -3.22 -214.02 L -3.13 -214.49 L -2.97 -214.97 L -2.74 -215.44 L -2.45 -215.89 L -2.08 -216.32 L -1.65 -216.72 L -1.16 -217.07 L -0.60 -217.37 L -0.00 -217.60 L 0.65 -217.76 L 1.34 -217.85 L 2.05 -217.85 L 2.78 -217.77 L 3.51 -217.59 L 4.24 -217.32 L 4.95 -216.95 L 5.63 -216.49 L 6.27 -215.94 L 6.85 -215.30 L 7.36 -214.58 L 7.80 -213.78 L 8.15 -212.92 L 8.40 -212.00 L 8.55 -211.04 L 8.58 -210.04 L 8.49 -209.03 L 8.29 -208.01 L 7.96 -207.00 L 7.51 -206.01 L 6.93 -205.07 L 6.23 -204.18 L 5.43 -203.36 L 4.51 -202.63 L 3.50 -201.99 L 2.40 -201.47 L 1.23 -201.07 L 0.00 -200.80 L -1.28 -200.67 L -2.58 -200.69 L -3.90 -200.86 L -5.21 -201.19 L -6.49 -201.67 L -7.73 -202.31 L -8.91 -203.09 L -10.01 -204.02 L -11.01 -205.08 L -11.89 -206.27 L -12.65 -207.57 L -13.26 -208.97 L -13.71 -210.45 L -14.00 -212.00 L -14.11 -213.59 L -14.04 -215.20 L -13.78 -216.82 L -13.33 -218.42 L -12.70 -219.98 L -11.88 -221.48 L -10.89 -222.89 L -9.73 -224.20 L -8.41 -225.38 L -6.94 -226.42 L -5.35 -227.29 L -3.65 -227.99 L -1.86 -228.50 L -0.00 -228.80 L 1.90 -228.89 L 3.83 -228.77 L 5.75 -228.42 L 7.64 -227.86 L 9.47 -227.07 L 11.22 -226.07 L 12.87 -224.87 L 14.39 -223.47 L 15.75 -221.90 L 16.94 -220.16 L 17.93 -218.28 L 18.72 -216.27 L 19.28 -214.17 L 19.60 -212.00 L 19.68 -209.78 L 19.50 -207.55 L 19.07 -205.33 L 18.38 -203.15 L 17.44 -201.04 L 16.26 -199.03 L 14.85 -197.15 L 13.22 -195.43 L 11.39 -193.88 L 9.37 -192.54 L 7.20 -191.42 L 4.90 -190.55 L 2.49 -189.94 L 0.00 -189.60 L -2.53 -189.54 L -5.07 -189.77 L -7.60 -190.29 L -10.07 -191.10 L -12.45 -192.19 L -14.71 -193.55 L -16.83 -195.17 L -18.76 -197.04 L -20.49 -199.12 L -21.98 -201.41 L -23.22 -203.88 L -24.18 -206.48 L -24.84 -209.20 L -25.20 -212.00 L -25.24 -214.84 L -24.96 -217.70 L -24.35 -220.52 L -23.43 -223.28 L -22.18 -225.94 L -20.64 -228.46 L -18.81 -230.81 L -16.71 -232.95 L -14.36 -234.86 L -11.80 -236.51 L -9.05 -237.86 L -6.14 -238.91 L -3.11 -239.63 L -0.00 -240.00" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(0)"><circle cx="-9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(0)"><circle cx="9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(0)"><circle cx="0" cy="-259" r="5.5" fill="currentColor" class="f s5"/></g><g transform="rotate(0)"><circle cx="0" cy="-271" r="4.1" fill="currentColor" class="f s5"/></g><g transform="rotate(0)"><circle cx="0" cy="-281" r="2.8" fill="currentColor" class="f s5"/></g><g transform="rotate(90)"><path d="M 0.00 -212.00 L -0.02 -211.80 L -0.09 -211.61 L -0.20 -211.43 L -0.35 -211.28 L -0.53 -211.15 L -0.75 -211.06 L -0.99 -211.01 L -1.25 -211.00 L -1.52 -211.04 L -1.80 -211.13 L -2.08 -211.27 L -2.34 -211.47 L -2.58 -211.71 L -2.80 -212.00 L -2.98 -212.34 L -3.12 -212.71 L -3.21 -213.12 L -3.24 -213.56 L -3.22 -214.02 L -3.13 -214.49 L -2.97 -214.97 L -2.74 -215.44 L -2.45 -215.89 L -2.08 -216.32 L -1.65 -216.72 L -1.16 -217.07 L -0.60 -217.37 L -0.00 -217.60 L 0.65 -217.76 L 1.34 -217.85 L 2.05 -217.85 L 2.78 -217.77 L 3.51 -217.59 L 4.24 -217.32 L 4.95 -216.95 L 5.63 -216.49 L 6.27 -215.94 L 6.85 -215.30 L 7.36 -214.58 L 7.80 -213.78 L 8.15 -212.92 L 8.40 -212.00 L 8.55 -211.04 L 8.58 -210.04 L 8.49 -209.03 L 8.29 -208.01 L 7.96 -207.00 L 7.51 -206.01 L 6.93 -205.07 L 6.23 -204.18 L 5.43 -203.36 L 4.51 -202.63 L 3.50 -201.99 L 2.40 -201.47 L 1.23 -201.07 L 0.00 -200.80 L -1.28 -200.67 L -2.58 -200.69 L -3.90 -200.86 L -5.21 -201.19 L -6.49 -201.67 L -7.73 -202.31 L -8.91 -203.09 L -10.01 -204.02 L -11.01 -205.08 L -11.89 -206.27 L -12.65 -207.57 L -13.26 -208.97 L -13.71 -210.45 L -14.00 -212.00 L -14.11 -213.59 L -14.04 -215.20 L -13.78 -216.82 L -13.33 -218.42 L -12.70 -219.98 L -11.88 -221.48 L -10.89 -222.89 L -9.73 -224.20 L -8.41 -225.38 L -6.94 -226.42 L -5.35 -227.29 L -3.65 -227.99 L -1.86 -228.50 L -0.00 -228.80 L 1.90 -228.89 L 3.83 -228.77 L 5.75 -228.42 L 7.64 -227.86 L 9.47 -227.07 L 11.22 -226.07 L 12.87 -224.87 L 14.39 -223.47 L 15.75 -221.90 L 16.94 -220.16 L 17.93 -218.28 L 18.72 -216.27 L 19.28 -214.17 L 19.60 -212.00 L 19.68 -209.78 L 19.50 -207.55 L 19.07 -205.33 L 18.38 -203.15 L 17.44 -201.04 L 16.26 -199.03 L 14.85 -197.15 L 13.22 -195.43 L 11.39 -193.88 L 9.37 -192.54 L 7.20 -191.42 L 4.90 -190.55 L 2.49 -189.94 L 0.00 -189.60 L -2.53 -189.54 L -5.07 -189.77 L -7.60 -190.29 L -10.07 -191.10 L -12.45 -192.19 L -14.71 -193.55 L -16.83 -195.17 L -18.76 -197.04 L -20.49 -199.12 L -21.98 -201.41 L -23.22 -203.88 L -24.18 -206.48 L -24.84 -209.20 L -25.20 -212.00 L -25.24 -214.84 L -24.96 -217.70 L -24.35 -220.52 L -23.43 -223.28 L -22.18 -225.94 L -20.64 -228.46 L -18.81 -230.81 L -16.71 -232.95 L -14.36 -234.86 L -11.80 -236.51 L -9.05 -237.86 L -6.14 -238.91 L -3.11 -239.63 L -0.00 -240.00" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(90)"><circle cx="-9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(90)"><circle cx="9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(90)"><circle cx="0" cy="-259" r="5.5" fill="currentColor" class="f s5"/></g><g transform="rotate(90)"><circle cx="0" cy="-271" r="4.1" fill="currentColor" class="f s5"/></g><g transform="rotate(90)"><circle cx="0" cy="-281" r="2.8" fill="currentColor" class="f s5"/></g><g transform="rotate(180)"><path d="M 0.00 -212.00 L -0.02 -211.80 L -0.09 -211.61 L -0.20 -211.43 L -0.35 -211.28 L -0.53 -211.15 L -0.75 -211.06 L -0.99 -211.01 L -1.25 -211.00 L -1.52 -211.04 L -1.80 -211.13 L -2.08 -211.27 L -2.34 -211.47 L -2.58 -211.71 L -2.80 -212.00 L -2.98 -212.34 L -3.12 -212.71 L -3.21 -213.12 L -3.24 -213.56 L -3.22 -214.02 L -3.13 -214.49 L -2.97 -214.97 L -2.74 -215.44 L -2.45 -215.89 L -2.08 -216.32 L -1.65 -216.72 L -1.16 -217.07 L -0.60 -217.37 L -0.00 -217.60 L 0.65 -217.76 L 1.34 -217.85 L 2.05 -217.85 L 2.78 -217.77 L 3.51 -217.59 L 4.24 -217.32 L 4.95 -216.95 L 5.63 -216.49 L 6.27 -215.94 L 6.85 -215.30 L 7.36 -214.58 L 7.80 -213.78 L 8.15 -212.92 L 8.40 -212.00 L 8.55 -211.04 L 8.58 -210.04 L 8.49 -209.03 L 8.29 -208.01 L 7.96 -207.00 L 7.51 -206.01 L 6.93 -205.07 L 6.23 -204.18 L 5.43 -203.36 L 4.51 -202.63 L 3.50 -201.99 L 2.40 -201.47 L 1.23 -201.07 L 0.00 -200.80 L -1.28 -200.67 L -2.58 -200.69 L -3.90 -200.86 L -5.21 -201.19 L -6.49 -201.67 L -7.73 -202.31 L -8.91 -203.09 L -10.01 -204.02 L -11.01 -205.08 L -11.89 -206.27 L -12.65 -207.57 L -13.26 -208.97 L -13.71 -210.45 L -14.00 -212.00 L -14.11 -213.59 L -14.04 -215.20 L -13.78 -216.82 L -13.33 -218.42 L -12.70 -219.98 L -11.88 -221.48 L -10.89 -222.89 L -9.73 -224.20 L -8.41 -225.38 L -6.94 -226.42 L -5.35 -227.29 L -3.65 -227.99 L -1.86 -228.50 L -0.00 -228.80 L 1.90 -228.89 L 3.83 -228.77 L 5.75 -228.42 L 7.64 -227.86 L 9.47 -227.07 L 11.22 -226.07 L 12.87 -224.87 L 14.39 -223.47 L 15.75 -221.90 L 16.94 -220.16 L 17.93 -218.28 L 18.72 -216.27 L 19.28 -214.17 L 19.60 -212.00 L 19.68 -209.78 L 19.50 -207.55 L 19.07 -205.33 L 18.38 -203.15 L 17.44 -201.04 L 16.26 -199.03 L 14.85 -197.15 L 13.22 -195.43 L 11.39 -193.88 L 9.37 -192.54 L 7.20 -191.42 L 4.90 -190.55 L 2.49 -189.94 L 0.00 -189.60 L -2.53 -189.54 L -5.07 -189.77 L -7.60 -190.29 L -10.07 -191.10 L -12.45 -192.19 L -14.71 -193.55 L -16.83 -195.17 L -18.76 -197.04 L -20.49 -199.12 L -21.98 -201.41 L -23.22 -203.88 L -24.18 -206.48 L -24.84 -209.20 L -25.20 -212.00 L -25.24 -214.84 L -24.96 -217.70 L -24.35 -220.52 L -23.43 -223.28 L -22.18 -225.94 L -20.64 -228.46 L -18.81 -230.81 L -16.71 -232.95 L -14.36 -234.86 L -11.80 -236.51 L -9.05 -237.86 L -6.14 -238.91 L -3.11 -239.63 L -0.00 -240.00" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(180)"><circle cx="-9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(180)"><circle cx="9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(180)"><circle cx="0" cy="-259" r="5.5" fill="currentColor" class="f s5"/></g><g transform="rotate(180)"><circle cx="0" cy="-271" r="4.1" fill="currentColor" class="f s5"/></g><g transform="rotate(180)"><circle cx="0" cy="-281" r="2.8" fill="currentColor" class="f s5"/></g><g transform="rotate(270)"><path d="M 0.00 -212.00 L -0.02 -211.80 L -0.09 -211.61 L -0.20 -211.43 L -0.35 -211.28 L -0.53 -211.15 L -0.75 -211.06 L -0.99 -211.01 L -1.25 -211.00 L -1.52 -211.04 L -1.80 -211.13 L -2.08 -211.27 L -2.34 -211.47 L -2.58 -211.71 L -2.80 -212.00 L -2.98 -212.34 L -3.12 -212.71 L -3.21 -213.12 L -3.24 -213.56 L -3.22 -214.02 L -3.13 -214.49 L -2.97 -214.97 L -2.74 -215.44 L -2.45 -215.89 L -2.08 -216.32 L -1.65 -216.72 L -1.16 -217.07 L -0.60 -217.37 L -0.00 -217.60 L 0.65 -217.76 L 1.34 -217.85 L 2.05 -217.85 L 2.78 -217.77 L 3.51 -217.59 L 4.24 -217.32 L 4.95 -216.95 L 5.63 -216.49 L 6.27 -215.94 L 6.85 -215.30 L 7.36 -214.58 L 7.80 -213.78 L 8.15 -212.92 L 8.40 -212.00 L 8.55 -211.04 L 8.58 -210.04 L 8.49 -209.03 L 8.29 -208.01 L 7.96 -207.00 L 7.51 -206.01 L 6.93 -205.07 L 6.23 -204.18 L 5.43 -203.36 L 4.51 -202.63 L 3.50 -201.99 L 2.40 -201.47 L 1.23 -201.07 L 0.00 -200.80 L -1.28 -200.67 L -2.58 -200.69 L -3.90 -200.86 L -5.21 -201.19 L -6.49 -201.67 L -7.73 -202.31 L -8.91 -203.09 L -10.01 -204.02 L -11.01 -205.08 L -11.89 -206.27 L -12.65 -207.57 L -13.26 -208.97 L -13.71 -210.45 L -14.00 -212.00 L -14.11 -213.59 L -14.04 -215.20 L -13.78 -216.82 L -13.33 -218.42 L -12.70 -219.98 L -11.88 -221.48 L -10.89 -222.89 L -9.73 -224.20 L -8.41 -225.38 L -6.94 -226.42 L -5.35 -227.29 L -3.65 -227.99 L -1.86 -228.50 L -0.00 -228.80 L 1.90 -228.89 L 3.83 -228.77 L 5.75 -228.42 L 7.64 -227.86 L 9.47 -227.07 L 11.22 -226.07 L 12.87 -224.87 L 14.39 -223.47 L 15.75 -221.90 L 16.94 -220.16 L 17.93 -218.28 L 18.72 -216.27 L 19.28 -214.17 L 19.60 -212.00 L 19.68 -209.78 L 19.50 -207.55 L 19.07 -205.33 L 18.38 -203.15 L 17.44 -201.04 L 16.26 -199.03 L 14.85 -197.15 L 13.22 -195.43 L 11.39 -193.88 L 9.37 -192.54 L 7.20 -191.42 L 4.90 -190.55 L 2.49 -189.94 L 0.00 -189.60 L -2.53 -189.54 L -5.07 -189.77 L -7.60 -190.29 L -10.07 -191.10 L -12.45 -192.19 L -14.71 -193.55 L -16.83 -195.17 L -18.76 -197.04 L -20.49 -199.12 L -21.98 -201.41 L -23.22 -203.88 L -24.18 -206.48 L -24.84 -209.20 L -25.20 -212.00 L -25.24 -214.84 L -24.96 -217.70 L -24.35 -220.52 L -23.43 -223.28 L -22.18 -225.94 L -20.64 -228.46 L -18.81 -230.81 L -16.71 -232.95 L -14.36 -234.86 L -11.80 -236.51 L -9.05 -237.86 L -6.14 -238.91 L -3.11 -239.63 L -0.00 -240.00" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" class="d s4" pathLength="1"/></g><g transform="rotate(270)"><circle cx="-9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(270)"><circle cx="9.5" cy="-249" r="4.4" fill="currentColor" class="f s5"/></g><g transform="rotate(270)"><circle cx="0" cy="-259" r="5.5" fill="currentColor" class="f s5"/></g><g transform="rotate(270)"><circle cx="0" cy="-271" r="4.1" fill="currentColor" class="f s5"/></g><g transform="rotate(270)"><circle cx="0" cy="-281" r="2.8" fill="currentColor" class="f s5"/></g><circle cx="0.00" cy="-165.00" r="4.4" fill="currentColor" class="f s2"/><circle cx="10.31" cy="-154.69" r="4.4" fill="currentColor" class="f s2"/><circle cx="20.63" cy="-144.38" r="4.4" fill="currentColor" class="f s2"/><circle cx="30.94" cy="-134.06" r="4.4" fill="currentColor" class="f s2"/><circle cx="41.25" cy="-123.75" r="4.4" fill="currentColor" class="f s2"/><circle cx="51.56" cy="-113.44" r="4.4" fill="currentColor" class="f s2"/><circle cx="61.88" cy="-103.13" r="4.4" fill="currentColor" class="f s2"/><circle cx="72.19" cy="-92.81" r="4.4" fill="currentColor" class="f s2"/><circle cx="82.50" cy="-82.50" r="4.4" fill="currentColor" class="f s2"/><circle cx="92.81" cy="-72.19" r="4.4" fill="currentColor" class="f s2"/><circle cx="103.13" cy="-61.88" r="4.4" fill="currentColor" class="f s2"/><circle cx="113.44" cy="-51.56" r="4.4" fill="currentColor" class="f s2"/><circle cx="123.75" cy="-41.25" r="4.4" fill="currentColor" class="f s2"/><circle cx="134.06" cy="-30.94" r="4.4" fill="currentColor" class="f s2"/><circle cx="144.38" cy="-20.63" r="4.4" fill="currentColor" class="f s2"/><circle cx="154.69" cy="-10.31" r="4.4" fill="currentColor" class="f s2"/><circle cx="165.00" cy="0.00" r="4.4" fill="currentColor" class="f s2"/><circle cx="154.69" cy="10.31" r="4.4" fill="currentColor" class="f s2"/><circle cx="144.38" cy="20.63" r="4.4" fill="currentColor" class="f s2"/><circle cx="134.06" cy="30.94" r="4.4" fill="currentColor" class="f s2"/><circle cx="123.75" cy="41.25" r="4.4" fill="currentColor" class="f s2"/><circle cx="113.44" cy="51.56" r="4.4" fill="currentColor" class="f s2"/><circle cx="103.13" cy="61.88" r="4.4" fill="currentColor" class="f s2"/><circle cx="92.81" cy="72.19" r="4.4" fill="currentColor" class="f s2"/><circle cx="82.50" cy="82.50" r="4.4" fill="currentColor" class="f s2"/><circle cx="72.19" cy="92.81" r="4.4" fill="currentColor" class="f s2"/><circle cx="61.88" cy="103.13" r="4.4" fill="currentColor" class="f s2"/><circle cx="51.56" cy="113.44" r="4.4" fill="currentColor" class="f s2"/><circle cx="41.25" cy="123.75" r="4.4" fill="currentColor" class="f s2"/><circle cx="30.94" cy="134.06" r="4.4" fill="currentColor" class="f s2"/><circle cx="20.63" cy="144.38" r="4.4" fill="currentColor" class="f s2"/><circle cx="10.31" cy="154.69" r="4.4" fill="currentColor" class="f s2"/><circle cx="0.00" cy="165.00" r="4.4" fill="currentColor" class="f s2"/><circle cx="-10.31" cy="154.69" r="4.4" fill="currentColor" class="f s2"/><circle cx="-20.63" cy="144.38" r="4.4" fill="currentColor" class="f s2"/><circle cx="-30.94" cy="134.06" r="4.4" fill="currentColor" class="f s2"/><circle cx="-41.25" cy="123.75" r="4.4" fill="currentColor" class="f s2"/><circle cx="-51.56" cy="113.44" r="4.4" fill="currentColor" class="f s2"/><circle cx="-61.88" cy="103.13" r="4.4" fill="currentColor" class="f s2"/><circle cx="-72.19" cy="92.81" r="4.4" fill="currentColor" class="f s2"/><circle cx="-82.50" cy="82.50" r="4.4" fill="currentColor" class="f s2"/><circle cx="-92.81" cy="72.19" r="4.4" fill="currentColor" class="f s2"/><circle cx="-103.13" cy="61.88" r="4.4" fill="currentColor" class="f s2"/><circle cx="-113.44" cy="51.56" r="4.4" fill="currentColor" class="f s2"/><circle cx="-123.75" cy="41.25" r="4.4" fill="currentColor" class="f s2"/><circle cx="-134.06" cy="30.94" r="4.4" fill="currentColor" class="f s2"/><circle cx="-144.38" cy="20.63" r="4.4" fill="currentColor" class="f s2"/><circle cx="-154.69" cy="10.31" r="4.4" fill="currentColor" class="f s2"/><circle cx="-165.00" cy="0.00" r="4.4" fill="currentColor" class="f s2"/><circle cx="-154.69" cy="-10.31" r="4.4" fill="currentColor" class="f s2"/><circle cx="-144.38" cy="-20.63" r="4.4" fill="currentColor" class="f s2"/><circle cx="-134.06" cy="-30.94" r="4.4" fill="currentColor" class="f s2"/><circle cx="-123.75" cy="-41.25" r="4.4" fill="currentColor" class="f s2"/><circle cx="-113.44" cy="-51.56" r="4.4" fill="currentColor" class="f s2"/><circle cx="-103.13" cy="-61.88" r="4.4" fill="currentColor" class="f s2"/><circle cx="-92.81" cy="-72.19" r="4.4" fill="currentColor" class="f s2"/><circle cx="-82.50" cy="-82.50" r="4.4" fill="currentColor" class="f s2"/><circle cx="-72.19" cy="-92.81" r="4.4" fill="currentColor" class="f s2"/><circle cx="-61.88" cy="-103.13" r="4.4" fill="currentColor" class="f s2"/><circle cx="-51.56" cy="-113.44" r="4.4" fill="currentColor" class="f s2"/><circle cx="-41.25" cy="-123.75" r="4.4" fill="currentColor" class="f s2"/><circle cx="-30.94" cy="-134.06" r="4.4" fill="currentColor" class="f s2"/><circle cx="-20.63" cy="-144.38" r="4.4" fill="currentColor" class="f s2"/><circle cx="-10.31" cy="-154.69" r="4.4" fill="currentColor" class="f s2"/><g transform="rotate(45)"><path d="M 0 -24 C 24 -44, 34 -88, 0 -106 C -34 -88, -24 -44, 0 -24 Z" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linejoin="round" class="d s1" pathLength="1"/></g><g transform="rotate(135)"><path d="M 0 -24 C 24 -44, 34 -88, 0 -106 C -34 -88, -24 -44, 0 -24 Z" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linejoin="round" class="d s1" pathLength="1"/></g><g transform="rotate(225)"><path d="M 0 -24 C 24 -44, 34 -88, 0 -106 C -34 -88, -24 -44, 0 -24 Z" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linejoin="round" class="d s1" pathLength="1"/></g><g transform="rotate(315)"><path d="M 0 -24 C 24 -44, 34 -88, 0 -106 C -34 -88, -24 -44, 0 -24 Z" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linejoin="round" class="d s1" pathLength="1"/></g><g transform="rotate(0)"><path d="M 1.50 -25.00 Q 2.90 -82.00, 5.50 -133.05 C 5.50 -139.38, -5.50 -139.38, -5.50 -133.05 Q -2.90 -82.00, -1.50 -25.00 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(0)"><path d="M 3.49 -24.83 Q 10.88 -71.40, 23.46 -112.87 C 24.74 -118.00, 15.82 -120.23, 14.53 -115.10 Q 6.12 -72.60, 0.91 -25.17 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(0)"><path d="M -0.91 -25.17 Q -6.12 -72.60, -14.53 -115.10 C -15.82 -120.23, -24.74 -118.00, -23.46 -112.87 Q -10.88 -71.40, -3.49 -24.83 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(0)"><path d="M 5.05 -24.66 Q 17.79 -60.95, 37.58 -91.00 C 39.86 -94.86, 33.13 -98.82, 30.86 -94.95 Q 14.21 -63.05, 2.95 -25.34 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(0)"><path d="M -2.95 -25.34 Q -14.21 -63.05, -30.86 -94.95 C -33.13 -98.82, -39.86 -94.86, -37.58 -91.00 Q -17.79 -60.95, -5.05 -24.66 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(90)"><path d="M 1.50 -25.00 Q 2.90 -82.00, 5.50 -133.05 C 5.50 -139.38, -5.50 -139.38, -5.50 -133.05 Q -2.90 -82.00, -1.50 -25.00 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(90)"><path d="M 3.49 -24.83 Q 10.88 -71.40, 23.46 -112.87 C 24.74 -118.00, 15.82 -120.23, 14.53 -115.10 Q 6.12 -72.60, 0.91 -25.17 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(90)"><path d="M -0.91 -25.17 Q -6.12 -72.60, -14.53 -115.10 C -15.82 -120.23, -24.74 -118.00, -23.46 -112.87 Q -10.88 -71.40, -3.49 -24.83 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(90)"><path d="M 5.05 -24.66 Q 17.79 -60.95, 37.58 -91.00 C 39.86 -94.86, 33.13 -98.82, 30.86 -94.95 Q 14.21 -63.05, 2.95 -25.34 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(90)"><path d="M -2.95 -25.34 Q -14.21 -63.05, -30.86 -94.95 C -33.13 -98.82, -39.86 -94.86, -37.58 -91.00 Q -17.79 -60.95, -5.05 -24.66 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(180)"><path d="M 1.50 -25.00 Q 2.90 -82.00, 5.50 -133.05 C 5.50 -139.38, -5.50 -139.38, -5.50 -133.05 Q -2.90 -82.00, -1.50 -25.00 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(180)"><path d="M 3.49 -24.83 Q 10.88 -71.40, 23.46 -112.87 C 24.74 -118.00, 15.82 -120.23, 14.53 -115.10 Q 6.12 -72.60, 0.91 -25.17 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(180)"><path d="M -0.91 -25.17 Q -6.12 -72.60, -14.53 -115.10 C -15.82 -120.23, -24.74 -118.00, -23.46 -112.87 Q -10.88 -71.40, -3.49 -24.83 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(180)"><path d="M 5.05 -24.66 Q 17.79 -60.95, 37.58 -91.00 C 39.86 -94.86, 33.13 -98.82, 30.86 -94.95 Q 14.21 -63.05, 2.95 -25.34 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(180)"><path d="M -2.95 -25.34 Q -14.21 -63.05, -30.86 -94.95 C -33.13 -98.82, -39.86 -94.86, -37.58 -91.00 Q -17.79 -60.95, -5.05 -24.66 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(270)"><path d="M 1.50 -25.00 Q 2.90 -82.00, 5.50 -133.05 C 5.50 -139.38, -5.50 -139.38, -5.50 -133.05 Q -2.90 -82.00, -1.50 -25.00 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(270)"><path d="M 3.49 -24.83 Q 10.88 -71.40, 23.46 -112.87 C 24.74 -118.00, 15.82 -120.23, 14.53 -115.10 Q 6.12 -72.60, 0.91 -25.17 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(270)"><path d="M -0.91 -25.17 Q -6.12 -72.60, -14.53 -115.10 C -15.82 -120.23, -24.74 -118.00, -23.46 -112.87 Q -10.88 -71.40, -3.49 -24.83 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(270)"><path d="M 5.05 -24.66 Q 17.79 -60.95, 37.58 -91.00 C 39.86 -94.86, 33.13 -98.82, 30.86 -94.95 Q 14.21 -63.05, 2.95 -25.34 Z" fill="currentColor" class="f s1"/></g><g transform="rotate(270)"><path d="M -2.95 -25.34 Q -14.21 -63.05, -30.86 -94.95 C -33.13 -98.82, -39.86 -94.86, -37.58 -91.00 Q -17.79 -60.95, -5.05 -24.66 Z" fill="currentColor" class="f s1"/></g><circle cx="0" cy="0" r="21" fill="none" stroke="currentColor" stroke-width="5.5" class="d s0" pathLength="1"/><circle cx="0" cy="0" r="10" fill="currentColor" class="f s0"/></svg>
+          <img class="avatar" src="assets/avatar.jpg" alt="Portrait of Aditya Borate" width="220" height="220">
+        </figure>
+        <div>
+          <h1>Aditya Borate</h1>
+          <p class="hero-role">
+            Visiting Undergraduate Researcher, <a href="https://www.caltech.edu" target="_blank" rel="noopener">Caltech</a><br>
+            B.Tech in Artificial Intelligence, <a href="https://iitgn.ac.in" target="_blank" rel="noopener">IIT Gandhinagar</a>
+          </p>
         </div>
       </div>
 
-      <div class="profile-img-wrapper">
-        <img src="assets/profile.jpg" alt="Aditya Borate" class="profile-img">
+      <p>
+        I am an undergraduate student in Artificial Intelligence at the
+        <a href="https://iitgn.ac.in" target="_blank" rel="noopener">Indian Institute of Technology Gandhinagar</a>
+        and a Visiting Undergraduate Researcher at the
+        <a href="https://www.caltech.edu" target="_blank" rel="noopener">California Institute of Technology</a>,
+        advised by <a href="https://ashishmahabal.net/" target="_blank" rel="noopener">Dr. Ashish Mahabal</a>.
+        At Caltech, I work on assessing the AI-readiness of biomedical datasets, MRI-based risk prediction for
+        prostate cancer, and single-cell analysis of imaging mass cytometry data. Previously, I worked on real-time
+        ultrasound segmentation and diffusion-based image restoration at IIT Gandhinagar.
+      </p>
+
+      <p>
+        My research interests span computer vision, medical AI and generative modeling, with a focus on
+        biomedical imaging and multimodal learning.
+      </p>
+
+      <div class="social-links">
+        <a href="mailto:aditya.borate@iitgn.ac.in" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email
+        </a>
+        <a href="https://github.com/adi776borate" target="_blank" rel="noopener" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/aditya-borate/" target="_blank" rel="noopener" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://drive.google.com/file/d/1KqMCdCuFKTSWW8DXolCUhb8vnjLhB6Dx/view?usp=sharing" target="_blank" rel="noopener" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          CV
+        </a>
       </div>
-    </div>
+    </section>
 
-    <!-- News & Highlights: tail -f news.log -->
-    <sectionheading>tail -f news.log</sectionheading>
-    <ul class="news-list">
-      <li class="news-item">
-        <span class="news-date">[Sep 2026]</span>
-        <span class="news-content">Presented poster titled <em>"Making EDRN Datasets AI Ready: Measuring Readiness Across Ten Dimensions"</em> at the <a href="https://edrn.cancer.gov/news-and-events/meeting-reports/15-sci/" target="_blank">15th EDRN Scientific Workshop 2026</a>.</span>
-      </li>
-      <li class="news-item">
-        <span class="news-date">[Aug 2026]</span>
-        <span class="news-content">Continuing as a Visiting Undergraduate Researcher at Caltech</span>
-      </li>
-      <li class="news-item">
-        <span class="news-date">[May 2026]</span>
-        <span class="news-content">Started Caltech SURF fellowship.</span>
-      </li>
-      <li class="news-item">
-        <span class="news-date">[Dec 2025]</span>
-        <span class="news-content">Awarded Diffusers MVP by Hugging Face for impactful open-source contributions.</span>
-      </li>
-      <li class="news-item">
-        <span class="news-date">[Aug 2025]</span>
-        <span class="news-content">Received 2nd Prize at IITGN Undergraduate Research Showcase for Histotripsy bubble
-          segmentation in ultrasound images.</span>
-      </li>
-      <li class="news-item">
-        <span class="news-date">[Aug 2023]</span>
-        <span class="news-content">Started my journey at IIT Gandhinagar as an undergrad.</span>
-      </li>
-    </ul>
-
-    <!-- Research Experience: cat experience.txt -->
-    <sectionheading>cat experience.txt</sectionheading>
-
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Visiting Undergraduate Researcher</papertitle> — <strong>California Institute of
-            Technology</strong>
-        </span>
-        <span class="project-date">[Aug 2026 – Present]</span>
-      </div>
-      <div class="project-authors">Advisor - Dr. Ashish Mahabal</div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li><strong>Data AI-Readiness Auditor:</strong> Building an LLM-powered tool that audits the AI-readiness of medical datasets across 10 dimensions, orchestrating document information extraction, a sandboxed code-executing exploratory data analysis agent, and multi-stage LLM scoring with a reviewer pass. Grounded judgments in cited evidence with DICOM-standard de-identification screening, and served open-weight LLMs locally with SGLang using INT8 quantization, speculative decoding, prefix caching, and hardware-aware concurrency.</li>
-        <li><strong>Multimodal MRI Risk Scoring for Prostate Cancer:</strong> Developing a multimodal 3D MRI-based risk score to predict biopsy-defined prostate cancer grade progression during active surveillance, aiming to improve risk stratification beyond the Prostate Imaging Reporting and Data System (PI-RADS).</li>
-        <li><strong>IMC Single-Cell Analysis:</strong> Developing an end-to-end pipeline for Hyperion imaging mass cytometry data from human colonic polyp tissue, encompassing cell segmentation, spillover compensation, cell typing, and spatial analysis. Comparing Cellpose-SAM and DeepCell across ~250 tissue regions to characterize segmentation quality, computational efficiency, and method-specific failure modes across tissue regions and cell types.</li>
+    <!-- ============ News ============ -->
+    <section id="news">
+      <h2 class="section-title">News</h2>
+      <ul class="news">
+        <li><time datetime="2026-09">Sep 2026</time><span>Presented our poster on measuring the AI-readiness of cancer datasets at the <a href="https://edrn.cancer.gov/news-and-events/meeting-reports/15-sci/" target="_blank" rel="noopener">15th EDRN Scientific Workshop</a> in Gaithersburg, MD.</span></li>
+        <li><time datetime="2026-08">Aug 2026</time><span>Continuing at Caltech as a Visiting Undergraduate Researcher.</span></li>
+        <li><time datetime="2026-05">May 2026</time><span>Started a Summer Undergraduate Research Fellowship (SURF) at Caltech.</span></li>
+        <li><time datetime="2026-01">Jan 2026</time><span>Our abstract on histotripsy ablation segmentation was accepted at ESUCI 2026, Rotterdam.</span></li>
+        <li><time datetime="2025-12">Dec 2025</time><span>Named a <strong>Diffusers MVP</strong> by Hugging Face for open-source contributions.</span></li>
+        <li><time datetime="2025-08">Aug 2025</time><span>Won 2nd prize at the IIT Gandhinagar Undergraduate Research Showcase for real-time histotripsy segmentation.</span></li>
       </ul>
-    </div>
+    </section>
 
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Summer Undergraduate Research Fellow</papertitle> — <strong>California Institute of
-            Technology</strong>
-        </span>
-        <span class="project-date">[May 2026 – July 2026]</span>
+    <!-- ============ Experience ============ -->
+    <section id="experience">
+      <h2 class="section-title">Research experience</h2>
+
+      <div class="entries">
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Visiting Undergraduate Researcher</h3>
+            <span class="entry-date">Aug 2026 – Present</span>
+          </div>
+          <p class="entry-org">California Institute of Technology</p>
+          <p class="entry-meta">Advisors: Dr. Ashish Mahabal, Prof. Daniel Rosenberg, Prof. Radka Stoyanova</p>
+
+          <h4 class="entry-sub">Data AI-Readiness Auditor</h4>
+          <ul>
+            <li>Building an LLM-powered tool that audits the AI-readiness of biomedical datasets across 10 dimensions, orchestrating document information extraction, a sandboxed code-executing exploratory data analysis agent, and multi-stage LLM scoring with a reviewer pass.</li>
+            <li>Grounded every LLM judgment in cited evidence through structured outputs, automated hallucination checks and schema validation with retries, with DICOM-standard de-identification screening before inference.</li>
+            <li>Served open-weight LLMs locally with SGLang, optimizing throughput with INT8 quantization, speculative decoding, prefix caching and hardware-aware concurrency.</li>
+          </ul>
+
+          <h4 class="entry-sub">IMC Single-Cell Analysis</h4>
+          <ul>
+            <li>Analyzing imaging mass cytometry data of colon polyps to test whether walnut consumption and urolithin A production alter polyp tissue; benchmarked cell segmentation methods across 250 tissue regions.</li>
+            <li>Developing the single-cell analysis pipeline, including graph-based clustering and marker-based cell-type annotation of over 4 million cells, to compare cellular composition and spatial organization of cells.</li>
+          </ul>
+
+          <h4 class="entry-sub">Multimodal MRI Risk Scoring for Prostate Cancer</h4>
+          <ul>
+            <li>Developing a 3D MRI-based risk score to predict which men on active surveillance will show prostate cancer grade progression at their next biopsy.</li>
+            <li>Combined a zero-shot MRI lesion detector trained on public PI-CAI data with routine clinical variables to reach AUROC 0.75 on held-out patients, approaching radiologists' PI-RADS (0.80).</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Summer Undergraduate Research Fellow</h3>
+            <span class="entry-date">May 2026 – Jul 2026</span>
+          </div>
+          <p class="entry-org">California Institute of Technology</p>
+          <p class="entry-meta">Advisors: Dr. Ashish Mahabal, Sean Kelly | <a href="https://1drv.ms/p/c/7a23ca27b38a3d37/IQA_Uryvo2RFR7AbzzdkeYkwAVRWPACfxGFvNR12YIzgxVw" target="_blank" rel="noopener">Presentation</a></p>
+          <ul>
+            <li>Operationalized and refined a quantitative ten-dimensional framework to assess the AI-readiness of biomedical datasets, auditing 10 cancer collections to expose gaps in label fidelity and operational readiness.</li>
+            <li>Developed pipelines transforming multimodal Early Detection Research Network (EDRN) cancer datasets into Croissant-compliant, AI-ready resources for large-scale machine learning applications.</li>
+            <li>Created tutorial notebooks demonstrating exploratory ML workflows on AI-ready medical datasets.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Undergraduate Researcher, CVIG Lab</h3>
+            <span class="entry-date">Jan 2026 – Apr 2026</span>
+          </div>
+          <p class="entry-org">IIT Gandhinagar</p>
+          <p class="entry-meta">Advisors: Prof. Shanmuganathan Raman, Akbar Ali | <a href="https://drive.google.com/file/d/1VP8FWItoQUQ3R5vgdwzHiitLjRBlC8M3/view?usp=sharing" target="_blank" rel="noopener">Poster</a></p>
+          <ul>
+            <li>Investigated whether injecting lightweight semantic (DINOv3) and structural (PiDiNet) guidance directly into a frozen SDXL diffusion prior could eliminate the need for disjoint pre-cleaning networks in blind image restoration, training on 30k+ images across multiple real-world datasets.</li>
+            <li>Designed a two-phase training regimen consisting of coarse structural alignment via noise-prediction training over moderate-to-high noise timesteps with pixel-space regression at low-noise timesteps, followed by perceptual and semantic-similarity refinement with pixel-space losses gated to low-noise timesteps.</li>
+            <li>Discovered that continuous low-quality latent injection anchors the diffusion prior to the input, and formulated a Restoration Sampling Strategy (RSS) that thresholds this injection across the sampling trajectory, achieving an SSIM of 0.50 under compound degradation.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Undergraduate Researcher, MUSE Lab</h3>
+            <span class="entry-date">Jan 2025 – May 2026</span>
+          </div>
+          <p class="entry-org">IIT Gandhinagar</p>
+          <p class="entry-meta">Advisors: Prof. Himanshu Shekhar, Prof. Kenneth Bader | <a href="https://drive.google.com/file/d/1CV034UQDd7AUb2tlNu6fb224EPHET3bK/view" target="_blank" rel="noopener">Poster</a></p>
+          <ul>
+            <li>Developing a real-time deep learning framework for automated segmentation of histotripsy-induced ablation zones in ultrasound imaging to enable treatment monitoring for renal tumors, using 1,280 B-mode frames from 13 RBC phantom studies in collaboration with the University of Chicago.</li>
+            <li>Designed causal, gain-invariant temporal features computed online from past frames that capture each pixel's running temporal variability, and trained an ImageNet-pretrained ConvNeXt U-Net with leave-one-sequence-out cross-validation that segments each frame in about 2 ms.</li>
+            <li>Outperformed prior state-of-the-art on the test set, with Dice 0.90 vs. 0.71 (+27%), mean IoU 0.90 vs. 0.75 (+20%), mean accuracy 0.94 vs. 0.80 (+17%), and Hausdorff distance 4.3 vs. 29.5 px (86% lower).</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Generative AI Intern</h3>
+            <span class="entry-date">Dec 2025 – Jan 2026</span>
+          </div>
+          <p class="entry-org">Soket AI Labs</p>
+          <p class="entry-meta"><a href="https://huggingface.co/soketlabs/sarthi-agri-v1" target="_blank" rel="noopener">Model Repository</a></p>
+          <ul>
+            <li>Contributed to the development of SARTHI, a domain-adapted agricultural advisory LLM fine-tuned from Gemma-3-27B-IT using LoRA-based supervised fine-tuning across 16×H100 GPUs on a 220k-sample synthetic chain-of-thought dataset for taxonomy-driven agronomic reasoning.</li>
+            <li>Developed LitGPT-to-HuggingFace conversion tools for standard serving stacks, indexed a 35GB+ continual pre-training corpus, and experimented with prompting techniques for structured reasoning.</li>
+          </ul>
+        </article>
+
       </div>
-      <div class="project-authors">
-        <span>Advisor - Dr. Ashish Mahabal, Sean Kelly</span>
-        <span class="project-links-inline">| <a
-            href="https://1drv.ms/p/c/7a23ca27b38a3d37/IQA_Uryvo2RFR7AbzzdkeYkwAVRWPACfxGFvNR12YIzgxVw"
-            target="_blank">Presentation</a></span>
+    </section>
+
+    <!-- ============ Presentations ============ -->
+    <section id="publications">
+      <h2 class="section-title">Presentations</h2>
+      <div class="pubs">
+        <div>
+          <p class="pub-title"><a href="https://drive.google.com/file/d/1TWl1QavCYFcZIFJJXtJh7RqoFnIJTPSS/view?usp=sharing" target="_blank" rel="noopener" aria-label="Poster: Making EDRN Datasets AI Ready: Measuring Readiness Across Ten Dimensions">Making EDRN Datasets AI Ready: Measuring Readiness Across Ten Dimensions<svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg></a></p>
+          <p class="pub-authors">A. Mahabal, D. Crichton, H. Kincaid, S. Kelly, I. Yanovsky, <strong>A. Borate</strong>, V. Jani, and the EDRN Team</p>
+          <p class="pub-venue">Presented at the <em>15th EDRN Scientific Workshop</em>, Gaithersburg, MD, Sep 2026</p>
+        </div>
+        <div>
+          <p class="pub-title"><a href="https://echocontrast.nl/wp-uploads/archive/Abstractbook-31st-ESUCI-2026.pdf#page=101" target="_blank" rel="noopener" aria-label="Abstract: Ultrasound Image Segmentation of Histotripsy Ablation Using DeepLabV3 with Combined Dice-Focal Loss">Ultrasound Image Segmentation of Histotripsy Ablation Using DeepLabV3 with Combined Dice-Focal Loss<svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg></a></p>
+          <p class="pub-authors">S. Jain, S. Gaonkar, <strong>A. Borate</strong>, R. Dhawan, K. B. Bader, and H. Shekhar</p>
+          <p class="pub-venue">Accepted at the <em>31st European Symposium on Ultrasound Contrast Imaging (ESUCI)</em>, Rotterdam, Netherlands, Jan 2026</p>
+        </div>
       </div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li>Operationalized and refined a quantitative ten-dimensional framework to assess the AI-readiness of medical datasets, auditing 10 cancer collections to expose gaps in label fidelity and operational readiness.</li>
-        <li>Developed pipelines transforming multi-modal Early Detection Research Network (EDRN) cancer datasets into
-          Croissant-compliant, AI-ready resources for large-scale machine learning applications.</li>
-        <li>Created tutorial notebooks demonstrating exploratory ML workflows on AI-ready medical datasets.</li>
+    </section>
+
+    <!-- ============ Open source ============ -->
+    <section id="open-source">
+      <h2 class="section-title">Open source</h2>
+      <div class="entries">
+        <article class="entry">
+          <h3>Diffusers</h3>
+          <p class="entry-meta"><a href="https://github.com/huggingface/diffusers/pulls?q=is%3Apr+author%3Aadi776borate+is%3Amerged+" target="_blank" rel="noopener">Contributions Link</a></p>
+          <ul>
+            <li>Contributed the FLUX.2 Klein inpaint pipeline; resolved critical hardware compatibility and inference bugs across multiple generation pipelines (FLUX, Kandinsky, Cosmos).</li>
+            <li>Awarded the Diffusers MVP title by Hugging Face for impactful open-source contributions.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <h3>LitGPT</h3>
+          <p class="entry-meta"><a href="https://github.com/Lightning-AI/litgpt/pulls?q=is%3Apr+author%3Aadi776borate+is%3Amerged" target="_blank" rel="noopener">Contributions Link</a></p>
+          <ul>
+            <li>Resolved generation and export bugs related to RoPE KV cache, distributed serving, and checkpoint conversion.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Honors ============ -->
+    <section id="honors">
+      <h2 class="section-title">Honors &amp; service</h2>
+      <ul class="compact">
+        <li><span class="item-title">Ethics Reviewer</span>, NeurIPS 2026</li>
+        <li><span class="item-title">Diffusers MVP</span>, Hugging Face, 2025</li>
+        <li><span class="item-title">2nd Prize</span>, IIT Gandhinagar Undergraduate Research Showcase, 2025</li>
+        <li><span class="item-title">All India Rank 5,374</span>, JEE Advanced (top 3% of 180,000+ candidates)</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Undergraduate Researcher</papertitle> — <strong>CVIG Lab, IIT Gandhinagar</strong>
-        </span>
-        <span class="project-date">[Feb 2026 – Present]</span>
-      </div>
-      <div class="project-authors">
-        <span>Advisor - Prof. Shanmuganathan Raman, Akbar Ali</span>
-        <span class="project-links-inline">| <a
-            href="https://drive.google.com/file/d/1VP8FWItoQUQ3R5vgdwzHiitLjRBlC8M3/view?usp=sharing"
-            target="_blank">Poster</a></span>
-      </div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li>Investigated whether injecting lightweight semantic (DINOv3) and structural (PiDiNet) guidance directly into
-          a frozen SDXL diffusion prior could eliminate the need for disjoint pre-cleaning networks in blind image
-          restoration, training on 30K+ images across multiple real-world datasets.</li>
-        <li>Designed a two-phase training regimen consisting of coarse structural alignment via noise-prediction training over moderate-to-high noise timesteps with pixel-space regression at low-noise timesteps, followed by perceptual and semantic-similarity refinement with pixel-space losses gated to low-noise timesteps.</li>
-        <li>Discovered that continuous low-quality latent injection anchors the diffusion prior to the input, and
-          formulated a Restoration Sampling Strategy (RSS) that thresholds this injection across the sampling trajectory
-          achieving an SSIM of 0.50 under compound degradation.</li>
-      </ul>
-    </div>
+    <!-- ============ Personal ============ -->
+    <section id="personal">
+      <h2 class="section-title">Outside research</h2>
+      <p>
+        In my free time, I enjoy graphic designing, playing badminton, and mobile photography. Check out some of my
+        <a href="clicks.html">clicks</a> and <a href="designs.html">designs</a>.
+      </p>
+    </section>
 
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Undergraduate Researcher</papertitle> — <strong>MUSE Lab, IIT Gandhinagar</strong>
-        </span>
-        <span class="project-date">[Jan 2025 – Present]</span>
-      </div>
-      <div class="project-authors">
-        <span>Advisor - Prof. Himanshu Shekhar, Prof. Kenneth Bader</span>
-        <span class="project-links-inline">| <a
-            href="https://drive.google.com/file/d/1CV034UQDd7AUb2tlNu6fb224EPHET3bK/view"
-            target="_blank">Presentation</a></span>
-      </div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li>Developing a real-time deep learning framework for automated segmentation of histotripsy-induced ablation zones in ultrasound imaging to enable treatment monitoring for renal tumors, using 1,280 B-mode frames from 13 RBC phantom studies in collaboration with the University of Chicago.</li>
-        <li>Designed causal, gain-invariant temporal features computed online from past frames that capture each pixel's running temporal variability, and trained an ImageNet-pretrained ConvNeXt U-Net with leave-one-sequence-out cross-validation that segments each frame in about 2 ms.</li>
-        <li>Outperformed prior state-of-the-art on the test set, with Dice 0.90 vs. 0.71 (+27%), mean IoU 0.90 vs. 0.75 (+20%), mean accuracy 0.94 vs. 0.80 (+17%), and Hausdorff distance 4.3 vs. 29.5 px (86% lower).</li>
-      </ul>
-    </div>
+  </main>
 
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Generative AI Intern</papertitle> — <strong>Soket AI Labs</strong>
-        </span>
-        <span class="project-date">[Dec 2025 – Jan 2026]</span>
-      </div>
-      <div class="project-authors">
-        <span class="project-links-inline"><a href="https://huggingface.co/soketlabs/sarthi-agri-v1"
-            target="_blank">[Model Repository]</a></span>
-      </div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li>Contributed to the development of SARTHI, a domain-adapted agricultural advisory LLM fine-tuned from
-          Gemma-3-27B-IT using LoRA Supervised Fine-tuning across 16×H100 GPUs on a 220K-sample synthetic
-          chain-of-thought dataset for taxonomy-driven agronomic reasoning.</li>
-        <li>Developed LitGPT-to-HuggingFace conversion tools for standard serving stacks, indexed a 35GB+ continual
-          pretraining corpus, and experimented with prompting techniques for structured reasoning.</li>
-      </ul>
-    </div>
-
-    <!-- Presentations & Abstracts: cat presentations.txt -->
-    <sectionheading>cat presentations.txt</sectionheading>
-
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Making EDRN Datasets AI Ready: Measuring Readiness Across Ten Dimensions</papertitle>
-          <span class="venue-badge">Poster</span>
-        </span>
-        <span class="project-date">[Sep 2026]</span>
-      </div>
-      <div class="project-authors">
-        <span>A. Mahabal, D. Crichton, H. Kincaid, S. Kelly, I. Yanovsky, <strong>A. Borate</strong>, V. Jani, and the EDRN Team</span>
-        <span class="project-links-inline">| <a href="https://edrn.cancer.gov/news-and-events/meeting-reports/15-sci/" target="_blank">Workshop Link</a></span>
-      </div>
-      <div class="project-desc">
-        Presented at the 15th EDRN Scientific Workshop, Gaithersburg, MD
-      </div>
-    </div>
-
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Ultrasound Image Segmentation of Histotripsy Ablation Using DeepLabV3 with Combined Dice-Focal Loss</papertitle>
-          <span class="venue-badge">Abstract</span>
-        </span>
-        <span class="project-date">[Jan 2026]</span>
-      </div>
-      <div class="project-authors">
-        <span>S. Jain, S. Gaonkar, <strong>A. Borate</strong>, R. Dhawan, K. B. Bader, and H. Shekhar</span>
-      </div>
-      <div class="project-desc">
-        Accepted at the 31st European Symposium on Ultrasound Contrast Imaging (ESUCI), Rotterdam, Netherlands
-      </div>
-    </div>
-
-    <!-- Open-Source Contributions: cat open_source.txt -->
-    <sectionheading>cat open_source.txt</sectionheading>
-
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>Diffusers</papertitle>
-        </span>
-      </div>
-      <div class="project-authors">
-        <span class="project-links-inline"><a href="https://github.com/huggingface/diffusers/pulls?q=is%3Apr+author%3Aadi776borate+is%3Amerged+" target="_blank">Contributions Link</a></span>
-      </div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li>Contributed FLUX.2 Klein inpaint pipeline, resolved critical hardware compatibility and inference bugs across multiple generation pipelines such as FLUX, Kandinsky, and Cosmos.</li>
-        <li>Awarded the Diffusers MVP title by Hugging Face for impactful open-source contributions.</li>
-      </ul>
-    </div>
-
-    <div class="project-entry">
-      <div class="project-title-line">
-        <span class="project-title-text">
-          <papertitle>LitGPT</papertitle>
-        </span>
-      </div>
-      <div class="project-authors">
-        <span class="project-links-inline"><a href="https://github.com/Lightning-AI/litgpt/pulls?q=is%3Apr+author%3Aadi776borate+is%3Amerged" target="_blank">Contributions Link</a></span>
-      </div>
-      <ul class="simple-list" style="margin-top: 4px;">
-        <li>Resolved generation and export bugs related to RoPE KV cache, distributed serving, and checkpoint conversion.</li>
-      </ul>
-    </div>
-
-    <!-- Professional Service: cat service.txt -->
-    <sectionheading>cat service.txt</sectionheading>
-    <ul class="simple-list">
-      <li>Reviewer: NeurIPS 2026 (Ethics Review Track)</li>
-    </ul>
-
-    <!-- Miscellaneous: cat misc.txt -->
-    <sectionheading>cat misc.txt</sectionheading>
-    <ul class="simple-list">
-      <li>In my free time, I enjoy graphic designing, playing badminton, and mobile photography.</li>
-      <li>Check out some of my <a href="clicks.html">clicks</a> and <a href="designs.html">designs</a>.</li>
-    </ul>
-
-    <div class="term-cursor-line">
-      <span class="term-prompt">$</span> <span class="term-cursor"></span>
-    </div>
-
-    <!-- Footer -->
-    <div class="footer-text">
-      Design inspired by Jon Barron • Last updated November 2026
-    </div>
-  </div>
+  <footer>
+    <svg class="rangoli-border" width="100%" height="24" aria-hidden="true" focusable="false"><defs><pattern id="rangoliBorder" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 Q6 0 12 12 T24 12 M0 12 Q6 24 12 12 T24 12" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="6" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><circle cx="12" cy="3" r="1.1"/><circle cx="12" cy="21" r="1.1"/></pattern></defs><rect width="100%" height="24" fill="url(#rangoliBorder)"/></svg>
+    <span>© <span id="year">2026</span> Aditya Borate</span>
+    <span>Last updated December 2026</span>
+  </footer>
 
   <script src="script.js"></script>
 </body>

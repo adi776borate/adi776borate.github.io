@@ -1,79 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Primary SEO -->
-  <title>Designs — Graphic Design by Aditya Borate</title>
-  <meta name="description" content="Graphic design and visual concepts by Aditya Borate, AI researcher at IIT Gandhinagar and Caltech. Posters, typography, and digital art.">
+  <title>Designs | Aditya Borate</title>
+  <meta name="description" content="Graphic design by Aditya Borate: posters, logos, typography and digital art.">
   <meta name="author" content="Aditya Borate">
-  <link rel="canonical" href="https://adi776borate.github.io/designs.html">
-
-
-  <!-- Robots -->
   <meta name="robots" content="index, follow">
-
+  <link rel="canonical" href="https://adi776borate.github.io/designs.html">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
   <script data-goatcounter="https://adi776borate.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body>
 
-  <div class="main-wrapper">
-    <!-- Header Navigation Actions -->
-    <div class="header-actions">
-      <a class="header-link" href="index.html">[Home]</a>
-      <a class="header-link" href="https://drive.google.com/file/d/1KqMCdCuFKTSWW8DXolCUhb8vnjLhB6Dx/view?usp=sharing" target="_blank">[CV]</a>
-      <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle theme">
-        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="12" cy="12" r="5"></circle>
-          <line x1="12" y1="1" x2="12" y2="3"></line>
-          <line x1="12" y1="21" x2="12" y2="23"></line>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-          <line x1="1" y1="12" x2="3" y2="12"></line>
-          <line x1="21" y1="12" x2="23" y2="12"></line>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner" style="max-width: 75rem;">
+      <a class="nav-name" href="index.html">Aditya Borate</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="clicks.html">Photos</a></li>
+        <li><a href="designs.html" aria-current="page">Designs</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
     </div>
+  </header>
 
-    <!-- Section Heading -->
-    <sectionheading>cat designs.txt</sectionheading>
+  <main id="main" class="wide">
+    <section class="page-head">
+      <h1>Designs</h1>
+      <p>Posters, logos and graphics I made for clubs, events and fun.</p>
+    </section>
 
-    <!-- Dynamic Masonry Image Grid -->
-    <div class="image-grid" id="designsGrid">
-      <img src="assets/designs/A4-Robowars-FinalPoster.png" class="image-grid-item" alt="Robowars Poster" loading="lazy">
-      <img src="assets/designs/Bubbly.png" class="image-grid-item" alt="Bubbly" loading="lazy">
-      <img src="assets/designs/Bumblebee.png" class="image-grid-item" alt="Bumblebee" loading="lazy">
-      <img src="assets/designs/DQ.png" class="image-grid-item" alt="DQ" loading="lazy">
-      <img src="assets/designs/Finquizzitive%20post.png" class="image-grid-item" alt="Finquizzitive Post" loading="lazy">
-      <img src="assets/designs/Fluid%20Abstract%20Diwali%20Wishes.png" class="image-grid-item" alt="Fluid Abstract" loading="lazy">
-      <img src="assets/designs/Hello%20World%20GIF.gif" class="image-grid-item" alt="Hello World GIF" loading="lazy">
-      <img src="assets/designs/Integration_Bee%20final.png" class="image-grid-item" alt="Integration Bee" loading="lazy">
-      <img src="assets/designs/KABPSTH%20post%20final.jpg" class="image-grid-item" alt="KABPSTH Post" loading="lazy">
-      <img src="assets/designs/bhasha_ani_jeevan.png" class="image-grid-item" alt="Bhasha Ani Jeevan" loading="lazy">
-      <img src="assets/designs/bhasha_ani_jeevan_2.png" class="image-grid-item" alt="Bhasha Ani Jeevan 2" loading="lazy">
-      <img src="assets/designs/burger%20ad.png" class="image-grid-item" alt="Burger Ad" loading="lazy">
-      <img src="assets/designs/fly.png" class="image-grid-item" alt="Fly" loading="lazy">
-      <img src="assets/designs/senate%20logo%20by%20me.png" class="image-grid-item" alt="Senate Logo" loading="lazy">
-      <img src="assets/designs/tshirt-final.png" class="image-grid-item" alt="Tshirt Final" loading="lazy">
+    <div class="gallery">
+      <button type="button"><img src="assets/designs/A4-Robowars-FinalPoster.png" alt="Robowars Poster" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/Bubbly.png" alt="Bubbly" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/Bumblebee.png" alt="Bumblebee" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/DQ.png" alt="Dq" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/Finquizzitive%20post.png" alt="Finquizzitive Post" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/Fluid%20Abstract%20Diwali%20Wishes.png" alt="Fluid Abstract Diwali Wishes" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/Hello%20World%20GIF.gif" alt="Hello World Gif" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/Integration_Bee%20final.png" alt="Integration Bee" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/KABPSTH%20post%20final.jpg" alt="Kabpsth Post" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/bhasha_ani_jeevan.png" alt="Bhasha Ani Jeevan" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/bhasha_ani_jeevan_2.png" alt="Bhasha Ani Jeevan 2" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/burger%20ad.png" alt="Burger Ad" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/fly.png" alt="Fly" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/senate%20logo%20by%20me.png" alt="Senate Logo" loading="lazy" decoding="async"></button>
+      <button type="button"><img src="assets/designs/tshirt-final.png" alt="Tshirt" loading="lazy" decoding="async"></button>
     </div>
+  </main>
 
-    <div class="term-cursor-line">
-      <span class="term-prompt">$</span> <span class="term-cursor"></span>
-    </div>
-
-    <!-- Footer -->
-    <div class="footer-text">
-      <a href="index.html">← Back to Home</a> • Design inspired by Jon Barron
-    </div>
-  </div>
+  <footer style="max-width: 75rem;">
+    <svg class="rangoli-border" width="100%" height="24" aria-hidden="true" focusable="false"><defs><pattern id="rangoliBorder" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 Q6 0 12 12 T24 12 M0 12 Q6 24 12 12 T24 12" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="6" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><circle cx="12" cy="3" r="1.1"/><circle cx="12" cy="21" r="1.1"/></pattern></defs><rect width="100%" height="24" fill="url(#rangoliBorder)"/></svg>
+    <span><a href="index.html">&larr; Back to home</a></span>
+    <span>&copy; <span id="year">2026</span> Aditya Borate</span>
+  </footer>
 
   <script src="script.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | Aditya Borate</title>
+  <meta name="robots" content="noindex">
+  <!-- GitHub Pages serves this page for missing URLs at any depth, so every path is root-absolute -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script data-goatcounter="https://adi776borate.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-name" href="/">Aditya Borate</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/clicks.html">Photos</a></li>
+        <li><a href="/designs.html">Designs</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="notfound">
+    <!-- A highway milestone: white stone, terracotta top, reading 404 -->
+    <svg class="milestone" viewBox="0 0 260 240" role="img" aria-label="An Indian highway milestone reading 404 kilometres">
+      <!-- road -->
+      <rect class="ms-road" x="0" y="214" width="260" height="16" rx="3"/>
+      <path class="ms-lane" d="M8 222h22M46 222h22M84 222h22M122 222h22M160 222h22M198 222h22M236 222h16"/>
+      <!-- ground and grass -->
+      <path class="ms-ground" d="M18 208h224"/>
+      <path class="ms-grass" d="M40 208c1-6 3-10 6-12M46 208c0-5-1-9-3-12M52 208c1-4 3-7 5-8M200 208c1-6 3-9 6-11M206 208c0-5-2-8-4-11M213 208c1-3 2-6 4-7"/>
+      
+      <!-- the face -->
+      <path class="ms-stone" d="M80 206V104a45 45 0 0 1 90 0v102z"/>
+      <path class="ms-top" d="M80 116v-12a45 45 0 0 1 90 0v12z"/>
+      <!-- plinth -->
+      <rect class="ms-plinth" x="72" y="204" width="106" height="8" rx="2"/>
+
+      <!-- lettering -->
+      <text class="ms-route" x="125" y="96" text-anchor="middle">NH 4</text>
+      <text class="ms-num" x="125" y="166" text-anchor="middle">404</text>
+      <text class="ms-unit" x="125" y="188" text-anchor="middle">km</text>
+    </svg>
+
+    <h1>Wrong turn.</h1>
+    <p>The page you&rsquo;re looking for isn&rsquo;t down this road.</p>
+
+    <a class="back-btn" id="backLink" href="/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Take me back</span>
+    </a>
+  </main>
+
+  <footer>
+    <svg class="rangoli-border" width="100%" height="24" aria-hidden="true" focusable="false"><defs><pattern id="rangoliBorder" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 Q6 0 12 12 T24 12 M0 12 Q6 24 12 12 T24 12" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="6" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><circle cx="12" cy="3" r="1.1"/><circle cx="12" cy="21" r="1.1"/></pattern></defs><rect width="100%" height="24" fill="url(#rangoliBorder)"/></svg>
+    <span>&copy; <span id="year">2026</span> Aditya Borate</span>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script>
+    // "Take me back": return to the previous page if it was on this site, otherwise go home
+    document.getElementById('backLink').addEventListener('click', function (e) {
+      try {
+        if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+          e.preventDefault();
+          history.back();
+        }
+      } catch (err) { /* fall through to the homepage link */ }
+    });
+  </script>
+</body>
+
+</html>
